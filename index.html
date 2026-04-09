@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Peta Paniki Baru - Talawaan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./resources/ol.css">
+    <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+    <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+    <link rel="stylesheet" href="./resources/qgis2web.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="retro-container">
+        <header class="retro-header">
+            <div class="header-content">
+                <h1>MAP KEC. TALAWAAN</h1>
+                <h2>DESA PANIKI BARU</h2>
+            </div>
+            <div class="coin-icon">🪙</div>
+        </header>
+
+        <div class="content-wrapper">
+            <aside class="sidebar">
+                <div class="retro-card desc-card">
+                    <div class="card-title brick-bg">
+                        <h3><i class="fas fa-info-circle"></i> DESKRIPSI WILAYAH</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            <strong>Desa Paniki Baru</strong> merupakan sebuah desa yang secara administratif terletak di <strong>Kecamatan Talawaan, Kabupaten Minahasa Utara, Provinsi Sulawesi Utara</strong>. 
+                        </p>
+                        <p>
+                            Desa ini memiliki luas wilayah sekitar 12 Hektar dan merupakan hasil pemekaran dari Desa Paniki Atas yang diresmikan pada tanggal 14 Februari 2008. Meskipun membawa nama "Paniki", wilayah ini berada di Minahasa Utara, berbeda dengan Paniki Bawah atau Paniki Satu yang berada di Kota Manado. Paniki Baru dikenal memiliki masyarakat yang unik dan hidup rukun berdampingan dari berbagai latar belakang suku serta agama.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="retro-card profile-card">
+                    <div class="card-title green-bg">
+                        <h3><i class="fas fa-gamepad"></i> About Me</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="profile-info">
+                            <span class="label">NAMA:</span>
+                            <span class="value">Megan Mesya Chiquita Manoppo</span>
+                        </div>
+                        <div class="profile-info">
+                            <span class="label">NIM:</span>
+                            <span class="value">241011060038</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="map-section">
+                <div class="map-frame retro-border">
+                    <div id="map">
+                        <div id="popup" class="ol-popup">
+                            <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                            <div id="popup-content"></div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script src="resources/qgis2web_expressions.js"></script>
+    <script src="./resources/functions.js"></script>
+    <script src="./resources/ol.js"></script>
+    <script src="./resources/ol-layerswitcher.js"></script>
+    <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+    
+    <script src="layers/BATASWILAYAHKELURAHANDESA10KBatas_Wilayah_KelurahanDesa_10K_ARshp_2.js"></script>
+    <script src="styles/BATASWILAYAHKELURAHANDESA10KBatas_Wilayah_KelurahanDesa_10K_ARshp_2_style.js"></script>
+    
+    <script src="./layers/layers.js" type="text/javascript"></script> 
+    <script src="./resources/Autolinker.min.js"></script>
+    <script src="./resources/qgis2web.js"></script>
+</body>
+</html>

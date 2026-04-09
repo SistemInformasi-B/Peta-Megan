@@ -1,0 +1,97 @@
+/* Palet Warna Super Mario Bros Retro */
+:root {
+    --mario-sky: #5C94FC;      
+    --mario-brick: #E84C14;    
+    --mario-green: #00A800;    
+    --mario-gold: #FCEA24;     
+    --mario-ground: #E0C098;   
+    --black: #000000;
+    --white: #FFFFFF;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: var(--mario-sky);
+    font-family: 'VT323', monospace; 
+    color: var(--black);
+    font-size: 1.2rem;
+}
+
+h1, h2, h3, .label {
+    font-family: 'Press Start 2P', cursive; 
+    text-transform: uppercase;
+}
+
+.retro-container {
+    display: flex; flex-direction: column; min-height: 100vh; padding: 20px;
+}
+
+.retro-header {
+    background-color: var(--mario-brick);
+    color: var(--white);
+    padding: 20px;
+    border: 4px solid var(--black);
+    box-shadow: 8px 8px 0px var(--black);
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-content h1 {
+    font-size: 1.5rem; margin-bottom: 10px; color: var(--mario-gold); text-shadow: 2px 2px 0px var(--black);
+}
+.header-content h2 { font-size: 0.9rem; line-height: 1.5; }
+
+.coin-icon { font-size: 3rem; animation: bounce 1s infinite alternate; }
+
+.content-wrapper { display: flex; gap: 30px; flex: 1; max-width: 1400px; margin: 0 auto; width: 100%; }
+
+.sidebar { width: 350px; display: flex; flex-direction: column; gap: 30px; }
+
+.retro-card {
+    background-color: var(--mario-ground);
+    border: 4px solid var(--black);
+    box-shadow: 8px 8px 0px var(--black);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.retro-card:hover { transform: translate(4px, 4px); box-shadow: 4px 4px 0px var(--black); }
+
+.card-title { padding: 15px; border-bottom: 4px solid var(--black); color: var(--white); }
+.card-title h3 { font-size: 0.8rem; text-shadow: 2px 2px 0px var(--black); }
+
+.brick-bg { background-color: var(--mario-brick); }
+.green-bg { background-color: var(--mario-green); }
+
+.card-content { padding: 20px; background-color: var(--white); }
+.card-content p { margin-bottom: 15px; line-height: 1.4; text-align: justify; }
+
+.profile-info { margin-bottom: 15px; }
+.profile-info .label { display: block; font-size: 0.7rem; color: var(--mario-brick); margin-bottom: 5px; }
+.profile-info .value { font-weight: bold; font-size: 1.3rem; }
+
+.map-section { flex: 1; display: flex; flex-direction: column; }
+
+.map-frame {
+    flex: 1; background-color: var(--white); border: 6px solid var(--mario-green);
+    box-shadow: 12px 12px 0px var(--black); padding: 4px; position: relative;
+}
+
+#map { width: 100%; height: 100%; min-height: 500px; border: 2px solid var(--black); }
+
+.ol-control > * {
+    background-color: var(--mario-gold) !important; color: var(--black) !important;
+    border: 2px solid var(--black) !important; box-shadow: 2px 2px 0px var(--black);
+    border-radius: 0 !important; font-family: 'Press Start 2P', cursive !important;
+}
+
+.ol-control > *:focus, .ol-control >*:hover {
+    background-color: var(--mario-brick) !important; color: var(--white) !important;
+    transform: translate(1px, 1px); box-shadow: 1px 1px 0px var(--black);
+}
+
+@keyframes bounce { 0% { transform: translateY(0); } 100% { transform: translateY(-10px); } }
+
+@media (max-width: 900px) {
+    .content-wrapper { flex-direction: column; } .sidebar { width: 100%; }
+}
